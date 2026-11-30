@@ -61,7 +61,7 @@ export default function Layout({ children, hideFooter = false }) {
       </main>
 
       {!hideFooter && <Footer />}
-      {pathname === "/" && <FreeTrainingFloat />}
+      {/* {pathname === "/" && <FreeTrainingFloat />} */}
       <WhatsAppFloat />
     </div>
   );
