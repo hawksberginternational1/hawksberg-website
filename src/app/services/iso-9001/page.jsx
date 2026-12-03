@@ -1,5 +1,6 @@
 import Layout from "@/components/Layout";
 import ServicePage from "@/components/ServicePage";
+import Link from "next/link";
 
 // Services Grid image
 import iso9001GridImage from "@/assets/services/iso-9001.webp";
@@ -74,6 +75,29 @@ export default function ISO9001() {
   return (
     <Layout>
       <ServicePage service={service} />
+    <section className="mx-auto max-w-7xl px-6 py-16">
+  <div className="rounded-2xl bg-[#0b203b] px-8 py-12 text-center text-white md:px-16">
+    <h2 className="mb-5 text-3xl font-semibold md:text-4xl">
+      Upgrade to ISO 9001:2026 with Expert Guidance
+    </h2>
+
+    <p className="mx-auto mb-4 max-w-4xl text-base leading-8 text-gray-200">
+      ISO 9001:2026 was published on 16 September 2026, and ISO 9001:2015
+      certificates must be upgraded by 30 September 2029.
+    </p>
+
+    <p className="mb-8 text-gray-200">
+      Learn more about ISO 9001:2026 updation or book a free evaluation today.
+    </p>
+
+    <Link
+      href="/services/iso-9001-2026"
+      className="inline-flex rounded-full bg-[#dfa02e] px-8 py-4 font-semibold text-black transition hover:bg-[#c98920]"
+    >
+      EXPLORE ISO 9001:2026 →
+    </Link>
+  </div>
+</section>
     </Layout>
   );
 }
