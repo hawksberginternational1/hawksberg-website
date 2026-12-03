@@ -24,6 +24,11 @@ export const serviceMenu = [
         to: "/services/iso-14001",
       },
       {
+  label: "ISO 14001:2026",
+  slug: "iso-14001-2026-transition-updation",
+  to: "/services/iso-14001-2026-transition-updation",
+},
+      {
         label: "ISO 9001",
         slug: "iso-9001",
         to: "/services/iso-9001",
