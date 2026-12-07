@@ -11,6 +11,19 @@ import {
 
 import Header from "@/components/Header";
 
+const DPDP_CERTIFICATE_NUMBER = "HBC-DP/2026/01";
+const DPDP_CERTIFICATE_ADDRESS =
+  "8/17, Ayyaoo Street, Ayyaoo Colony, Aminjikarai, Chennai - 600029";
+
+const formatCertificateDate = (date, separator = "/") => {
+  if (!date) return "Not provided";
+
+  const [year, month, day] = date.split("-");
+  return year && month && day
+    ? `${day}${separator}${month}${separator}${year}`
+    : date;
+};
+
 export default function CertificateVerificationPage() {
   const [form, setForm] = useState({
     certificate_number: "",
@@ -19,6 +32,8 @@ export default function CertificateVerificationPage() {
 
   const [submitting, setSubmitting] = useState(false);
   const [result, setResult] = useState(null);
+  const isDpdpCertificate =
+    result?.certificate?.certificate_number === DPDP_CERTIFICATE_NUMBER;
 
   const handleChange = (e) => {
     setForm((current) => ({ ...current, [e.target.name]: e.target.value }));
@@ -357,40 +372,76 @@ export default function CertificateVerificationPage() {
     }`}
   >
     {result.verified && result.certificate ? (
-      <>
-        <h3 className="font-semibold">
-          {result.message}
-        </h3>
+      isDpdpCertificate ? (
+        <>
+          <div className="mt-4 grid gap-4 sm:grid-cols-3">
+            <div>
+              <p className="text-sm font-semibold">Company Name</p>
+              <p className="mt-1 text-sm break-words">
+                {result.certificate.company ||
+                  result.certificate.name ||
+                  "Not provided"}
+              </p>
+            </div>
 
-        <div className="mt-4 grid gap-4 sm:grid-cols-3">
-          <div>
-            <p className="text-sm font-semibold">Name</p>
-            <p className="mt-1 text-sm break-words">
-              {result.certificate.name || "Not provided"}
-            </p>
+            <div>
+              <p className="text-sm font-semibold">Company Address</p>
+              <p className="mt-1 text-sm break-words">
+                {DPDP_CERTIFICATE_ADDRESS}
+              </p>
+            </div>
+
+            <div>
+              <p className="text-sm font-semibold">Certificate Date</p>
+              <p className="mt-1 text-sm break-words">
+                {formatCertificateDate(
+                  result.certificate.certificate_date || form.certificate_date,
+                  "-"
+                )}
+              </p>
+            </div>
           </div>
 
-          <div>
-            <p className="text-sm font-semibold">
-              Certificate Number
-            </p>
-            <p className="mt-1 text-sm break-words">
-              {result.certificate.certificate_number || "Not provided"}
-            </p>
+          <p className="mt-5 font-semibold text-emerald-700">
+            ✓ Verified — Hawksberg International
+          </p>
+        </>
+      ) : (
+        <>
+          <h3 className="font-semibold">
+            {result.message}
+          </h3>
+
+          <div className="mt-4 grid gap-4 sm:grid-cols-3">
+            <div>
+              <p className="text-sm font-semibold">Name</p>
+              <p className="mt-1 text-sm break-words">
+                {result.certificate.name || "Not provided"}
+              </p>
+            </div>
+
+            <div>
+              <p className="text-sm font-semibold">
+                Certificate Number
+              </p>
+              <p className="mt-1 text-sm break-words">
+                {result.certificate.certificate_number || "Not provided"}
+              </p>
+            </div>
+
+            <div>
+              <p className="text-sm font-semibold">Training</p>
+              <p className="mt-1 text-sm break-words">
+                {result.certificate.training || "Not provided"}
+              </p>
+            </div>
           </div>
 
-          <div>
-            <p className="text-sm font-semibold">Training</p>
-            <p className="mt-1 text-sm break-words">
-              {result.certificate.training || "Not provided"}
-            </p>
-          </div>
-        </div>
-
-        <p className="mt-5 font-semibold text-emerald-700">
-          ✓ Verified — Hawksberg International
-        </p>
-      </>
+          <p className="mt-5 font-semibold text-emerald-700">
+            ✓ Verified — Hawksberg International
+          </p>
+        </>
+      )
     ) : (
       <>
         <h3 className="font-semibold">
