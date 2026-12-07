@@ -12,8 +12,14 @@ class CertificateVerificationRequest(BaseModel):
 
 class CertificateDetails(BaseModel):
     name: str
+    company: str | None = None
     certificate_number: str
+    certificate_date: date
     training: str
+    address: str | None = None
+    certificate_type: str | None = None
+    compliance: str | None = None
+    authorized_signatory: str | None = None
 
 
 class CertificateVerificationResponse(BaseModel):

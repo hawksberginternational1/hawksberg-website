@@ -22,6 +22,10 @@ class Certificate(Base):
     )
     date = Column(Date, nullable=False)
     training = Column(String, nullable=False)
+    address = Column(String, nullable=True)
+    certificate_type = Column(String, nullable=True)
+    compliance = Column(String, nullable=True)
+    authorized_signatory = Column(String, nullable=True)
 
 
 class CertificateVerificationLog(Base):

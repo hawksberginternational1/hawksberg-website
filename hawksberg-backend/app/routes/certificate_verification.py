@@ -45,8 +45,14 @@ def verify_certificate(
         if certificate is not None:
             details = CertificateDetails(
                 name=certificate.name,
+                company=certificate.company,
                 certificate_number=certificate.certificate_number,
+                certificate_date=certificate.date,
                 training=certificate.training,
+                address=certificate.address,
+                certificate_type=certificate.certificate_type,
+                compliance=certificate.compliance,
+                authorized_signatory=certificate.authorized_signatory,
             )
 
         # Store verification attempt in audit/log table
