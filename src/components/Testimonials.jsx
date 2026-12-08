@@ -130,21 +130,21 @@ export default function Testimonials() {
   const activeItem = items[activeIndex];
 
   return (
-    <section className="container-x bg-[#faf9f6] py-10 md:py-12">
+    <section className="container-x bg-brand py-10 md:py-12">
 
       {/* Heading */}
       <div className="mx-auto max-w-2xl text-center">
-        <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-gold">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white">
           Client Testimonials
         </p>
 
-        <h2 className="mt-2 font-display text-3xl md:text-4xl">
+        <h2 className="mt-2 font-display text-3xl text-white md:text-4xl">
           What our clients say
         </h2>
 
         <div className="mx-auto mt-3 gold-divider" />
 
-        <p className="mt-3 text-sm text-muted-foreground">
+        <p className="mt-3 text-sm text-white">
           Trusted feedback from organizations we have worked with.
         </p>
       </div>
@@ -154,9 +154,9 @@ export default function Testimonials() {
 
         <div
           key={activeIndex}
-          className="overflow-hidden rounded-xl border border-border bg-white shadow-[0_8px_25px_rgba(15,23,42,0.05)] transition-all duration-500"
+          className="overflow-hidden rounded-xl bg-brand shadow-[0_12px_30px_rgba(0,0,0,0.22)] transition-all duration-500 hover:-translate-y-0.5"
         >
-          <div className="h-1 w-full gradient-gold" />
+          <div className="h-1 w-full bg-white" />
 
           <div className="px-5 py-6 sm:px-8 sm:py-7 md:px-10">
 
@@ -166,7 +166,7 @@ export default function Testimonials() {
                 Client Organization
               </p>
 
-              <h3 className="mt-2 font-display text-xl font-semibold leading-snug text-slate-900 sm:text-2xl">
+              <h3 className="mt-2 font-display text-xl font-semibold leading-snug text-white sm:text-2xl">
                 {activeItem.company}
               </h3>
             </div>
@@ -175,7 +175,7 @@ export default function Testimonials() {
 
             {/* Feedback */}
             <div>
-              <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.15em] text-slate-500">
+              <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.15em] text-white">
                 Client Feedback
               </p>
 
@@ -184,7 +184,7 @@ export default function Testimonials() {
                   “
                 </span>
 
-                <p className="min-w-0 flex-1 text-sm leading-7 text-slate-700 sm:text-[15px]">
+                <p className="min-w-0 flex-1 text-sm leading-7 text-white sm:text-[15px]">
                   {activeItem.quote}
                 </p>
               </div>
@@ -197,16 +197,16 @@ export default function Testimonials() {
                   Feedback By
                 </p>
 
-                <p className="mt-1 text-base font-semibold text-slate-900">
+                <p className="mt-1 text-base font-semibold text-white">
                   {activeItem.name}
                 </p>
 
-                <p className="text-xs text-slate-500">
+                <p className="text-xs text-white">
                   {activeItem.role}
                 </p>
               </div>
 
-              <p className="text-[10px] font-medium uppercase tracking-wider text-slate-400">
+              <p className="text-[10px] font-medium uppercase tracking-wider text-white">
                 Hawksberg International Certification
               </p>
             </div>
