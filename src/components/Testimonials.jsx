@@ -91,28 +91,29 @@ const items = [
     company: "RABWIN INDUSTRIES PRIVATE LIMITED",
     quote:
       "Hawksberg delivered professional, timely service with exceptional expertise and responsiveness throughout our engagement. Their practical recommendations and attention to detail strengthened our management systems and compliance. We confidently recommend Hawksberg for reliable certification, auditing, and management system consulting services.",
-    name: "Mr. A.V. Arulprakasam",
-    role: "Management Representative",
+    // name: "Mr. A.V. Arulprakasam",
+    // role: "Management Representative",
   },
   {
     company: "DATAMINFO LTD T/A MAVARICK",
     quote:
       "We are highly satisfied with the professional services delivered by Hawksberg for the Information Security Management System covering Analytical Software for Manufacturing Productivity Management, Energy Management, and Carbon Reporting. Their team demonstrated strong technical expertise, professionalism, and a thorough understanding of our business and compliance requirements. The engagement was managed efficiently, with practical recommendations that strengthened our management system and information security controls. We appreciate their commitment to quality and would confidently recommend their services to organizations seeking reliable certification and compliance support.",
-    name: "Ms. Riya Parikh",
-    role: "Authorized Client Representative",
+    // name: "Ms. Riya Parikh",
+    // role: "Authorized Client Representative",
   },
   {
-  company: "MINISTRY OF INTERIOR – SECURITY PRINTING PRESS",
+  // company: "MINISTRY OF INTERIOR – SECURITY PRINTING PRESS",
+  company: "SECURITY PRINTING PRESS",
   quote:
     "Your team showed great dedication, a positive attitude and a strong grasp of the project requirements. Working with your team was a pleasant experience.",
-  name: "Mr. Syed Sakubar Malungu",
+  //name: "Mr. Syed Sakubar Malungu",
 },
 {
   company: "LE MÉRIDIEN GURGAON, DELHI NCR",
   quote:
     "We, Le Méridien Gurgaon, Delhi NCR, are pleased with the professional services provided by Hawksberg International Certification for our ISO 14001:2015 Environmental Management System. Hawksberg supported us in conducting Internal Audits, facilitating Management Review Meetings (MRM), and providing guidance for the effective closure of External Audit Nonconformities (NCs). Their team demonstrated good technical knowledge, professionalism, and timely support throughout the engagement. The services provided helped us strengthen our environmental management system, ensure compliance with ISO 14001:2015 requirements, and support our continual improvement initiatives. We appreciate their valuable support and look forward to continuing our association with Hawksberg International Certification.",
-  name: "Mr. Kamlesh Singh",
-  role: "DOE",
+  // name: "Mr. Kamlesh Singh",
+  // role: "DOE",
 },
 ];
 
@@ -192,7 +193,7 @@ export default function Testimonials() {
 
             {/* Feedback By */}
             <div className="mt-5 flex flex-col gap-2 border-t border-slate-200 pt-5 sm:flex-row sm:items-center sm:justify-between">
-              <div>
+              {/* <div>
                 <p className="text-[10px] font-semibold uppercase tracking-[0.15em] text-gold">
                   Feedback By
                 </p>
@@ -204,7 +205,7 @@ export default function Testimonials() {
                 <p className="text-xs text-white">
                   {activeItem.role}
                 </p>
-              </div>
+              </div> */}
 
               <p className="text-[10px] font-medium uppercase tracking-wider text-white">
                 Hawksberg International Certification
