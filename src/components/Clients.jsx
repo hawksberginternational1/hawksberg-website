@@ -145,11 +145,11 @@ const LogoRow = ({ logos, reverse = false }) => {
 //               }`} 
 className={`object-contain transition-transform duration-300 hover:scale-110 ${ 
   [accumed, steam, cygnus, salzer, isid, innovex].includes(logo) 
-  ? "max-h-10 w-auto" 
+  ? "max-h-10 w-auto"
   : logo === amritha
-    ? "max-h-16 w-auto"
-    : [aloft, epc, asiaeo, mobility, janatics, iit, vit, courtyard, barani].includes(logo) 
-    ? "max-h-24 w-auto" 
+    ? "max-h-16 w-auto" 
+    : [aloft, epc, asiaeo, mobility, janatics, iit, vit,courtyard, barani].includes(logo) 
+    ? "max-h-18 w-auto"
     : "max-h-18 w-auto" 
 }`} 
   loading="lazy" 
