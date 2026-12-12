@@ -43,7 +43,7 @@ import westin from "@/assets/clients/westin.webp";
 const clients = [
   { image: iit, name: "IIT Madras" },
   { image: vit, name: "VIT University" },
-  { image: amritha, name: "Amrita Vishwa Vidyapeetham" },
+  { image: amritha, name: "AMET university" },
   { image: jmi, name: "Jamia Millia Islamia" },
   { image: accumed, name: "AccuMed" },
   { image: aloft, name: "Aloft Hotels" },
