@@ -76,7 +76,10 @@ export default function RootLayout({ children }) {
   />
   <meta name="language" content="English" />
   {/* <meta name="business-profile-verification" content="44dCRwknURfo1pWVB3Q9kyzUm58ZkanRswQSFja09XU" /> */}
-  <meta name="business-profile-verification" content="HCmMia2JomsMvClJVTnrhIKltg7wQntZQWAL2Rb9qOU">
+  <meta
+  name="business-profile-verification"
+  content="HCmMia2JomsMvClJVTnrhIKltg7wQntZQWAL2Rb9qOU"
+/>
 </head>
 
    
