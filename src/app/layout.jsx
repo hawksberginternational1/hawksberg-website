@@ -75,15 +75,10 @@ export default function RootLayout({ children }) {
     content="text/html; charset=utf-8"
   />
   <meta name="language" content="English" />
+  <meta name="business-profile-verification" content="44dCRwknURfo1pWVB3Q9kyzUm58ZkanRswQSFja09XU" />
 </head>
 
-    {/* <body> 
-      {children} 
-      <script 
-        type="application/ld+json" 
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }} 
-      /> 
-    </body>  */}
+   
     <body>
   {children}
 
