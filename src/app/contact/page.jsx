@@ -69,13 +69,21 @@ export default function Contact() {
                     <br />
                     Chennai, Tamil Nadu 600019
                   </p> */}
-                   <p className="mt-2 text-sm leading-7 text-foreground">
+                   {/* <p className="mt-2 text-sm leading-7 text-foreground">
     Hawksberg International certification
     <br />
     Plot No. 143, Door No. 87, 1st Floor, 4th Cross Street,
     <br />
     Thirumalai Nagar, Perungudi,Tamil Nadu,Chennai, 600096
-  </p>
+  </p> */}
+
+  <p className="mt-2 text-sm leading-7 text-foreground">
+  Door No.87, 1st Floor, Plot No.143,
+  <br />
+  4th Cross St, Phase-1, Thirumalai Nagar Annexe,
+  <br />
+  Perungudi, Chennai, Tamil Nadu 600096
+</p>
                 </div>
 
                 {/* Dubai Office */}
@@ -144,7 +152,7 @@ export default function Contact() {
           />
         </div>
       </section> */}
-      <section className="container-x pb-24">
+      {/* <section className="container-x pb-24">
   <div className="overflow-hidden rounded-2xl border border-border shadow-soft">
     <iframe
       title="Hawksberg International location"
@@ -154,7 +162,19 @@ export default function Contact() {
       referrerPolicy="no-referrer-when-downgrade"
     />
   </div>
+</section> */}
+<section className="container-x pb-24">
+  <div className="overflow-hidden rounded-2xl border border-border shadow-soft">
+    <iframe
+      title="Hawksberg International Location"
+      src="https://www.google.com/maps?q=Hawksberg+International+Perungudi+Chennai&output=embed"
+      className="h-[420px] w-full"
+      loading="lazy"
+      referrerPolicy="no-referrer-when-downgrade"
+    />
+  </div>
 </section>
+
     </Layout>
   );
 }
