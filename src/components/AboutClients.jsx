@@ -39,6 +39,8 @@ import space from "@/assets/clients/space.webp";
 import state from "@/assets/clients/state.webp";
 import steam from "@/assets/clients/steam.webp";
 import westin from "@/assets/clients/westin.webp";
+import nit from "@/assets/clients/NIT.webp";
+import eaglesDare from "@/assets/clients/Eagles Dare.webp";
 
 const clients = [
   { image: iit, name: "IIT Madras" },
@@ -80,6 +82,8 @@ const clients = [
   { image: state, name: "State of Qatar" },
   { image: steam, name: "Steam" },
   { image: westin, name: "Westin Hotels & Resorts" },
+  { image: nit, name: "NIT" },
+  { image: eaglesDare, name: "Eagles Dare" }
 ];
 
 function ClientCard({ image, name }) {

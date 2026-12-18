@@ -45,6 +45,8 @@ import alofts from "@/assets/clients/aloft.webp";
 import kurinji from "@/assets/clients/kurinji.webp";
 import state from "@/assets/clients/state.webp";
 import revx from "@/assets/clients/revx.webp";
+import nit from "@/assets/clients/NIT.webp";
+import eaglesDare from "@/assets/clients/Eagles Dare.webp";
 
 const firstRow = [
   iit,
@@ -70,6 +72,8 @@ const firstRow = [
 ];
 
 const secondRow = [
+  nit,
+  eaglesDare,
   state,
   jmi,
   gighz,
