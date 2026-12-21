@@ -30,6 +30,7 @@ from app.routes import (
     certificate_verification,
     free_training_registration,
     dpdp_enquiry,
+    float_enquiry,
 )
 
 Base.metadata.create_all(bind=engine)
@@ -78,6 +79,7 @@ app.include_router(iso14001_quiz.router)
 app.include_router(certificate_verification.router)
 app.include_router(free_training_registration.router)
 app.include_router(dpdp_enquiry.router)
+app.include_router(float_enquiry.router, prefix="/api")
 
 
 @app.get("/")
