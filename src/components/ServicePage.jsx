@@ -5,6 +5,7 @@ import Link from "next/link";
 
 import EnquiryForm from "./EnquiryForm";
 import TisaxSections from "./TisaxSections";
+import DPDPCallout from "./DPDPCallout";
 
 export default function ServicePage({ service }) {
   const [openFaq, setOpenFaq] = useState(null);
@@ -192,6 +193,11 @@ export default function ServicePage({ service }) {
                     {paragraph}
                   </p>
                 ))}
+              </div>
+
+                {/* DPDP Consulting Callout */}
+              <div className="container-x mx-auto">
+                <DPDPCallout />
               </div>
 
               {/* -------------------------------------------------
@@ -528,6 +534,12 @@ export default function ServicePage({ service }) {
                       key={`${section.title}-${index}`}
                       className="mt-12"
                     >
+                      {service.slug === "iso-27001" &&
+  section.title === "Why Chennai companies need ISO 27001?" && (
+    <div className="container-x mx-auto">
+      <DPDPCallout />
+    </div>
+  )}
                       {!section.faqs?.length && (
                         <>
                           <h2 className="font-display text-3xl">
@@ -640,6 +652,7 @@ export default function ServicePage({ service }) {
               <h2 className="font-display text-3xl">
                 What you get
               </h2>
+              
 
               <div className="mt-3 gold-divider" />
 

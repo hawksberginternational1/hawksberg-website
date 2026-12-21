@@ -1,6 +1,7 @@
 import Layout from "@/components/Layout";
 import ServicePage from "@/components/ServicePage";
 import DPDPCallout from "@/components/DPDPCallout";
+import { Lightbulb } from "lucide-react";
 
 // Services Grid image
 import dpdpGridImage from "@/assets/services/dpdp.webp";
@@ -37,6 +38,8 @@ export const service = {
 
     "Failure to maintain reasonable security safeguards can attract penalties of up to ₹250 crore under the Act, along with regulatory notices and reputational damage. Assessing your readiness early is far cheaper than responding to a breach or notice later.",
   ],
+
+  
 
   // ------------------------------------------------------------
   // DPDP COMPLIANCE AUDIT
@@ -242,9 +245,9 @@ export default function DPDP() {
     <Layout>
       <ServicePage service={service} />
       {/* DPDP Consulting Callout */}
-      <div className="container-x mx-auto px-5 pb-16">
+      {/* <div className="container-x mx-auto px-5 pb-16">
         <DPDPCallout />
-      </div>  
+      </div>   */}
     </Layout>
   );
 }

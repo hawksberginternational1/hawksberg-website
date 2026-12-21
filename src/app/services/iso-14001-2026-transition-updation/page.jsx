@@ -180,6 +180,11 @@ export default function ISO14001TransitionPage() {
                 their EMS and clear the transition audit without disruption.
               </p>
             </section>
+            <section>
+              <div className="container-x mx-auto">
+                <DPDPCallout />
+              </div>
+            </section>
 
             <section>
               <h2 className="mb-7 text-2xl font-semibold md:text-3xl">
@@ -358,9 +363,9 @@ export default function ISO14001TransitionPage() {
         </div>
 
         {/* DPDP Consulting Callout */}
-        <section className="container-x mx-auto px-5 pb-16">
+        {/* <section className="container-x mx-auto px-5 pb-16">
           <DPDPCallout />
-        </section>
+        </section> */}
       </main>
     </Layout>
   );

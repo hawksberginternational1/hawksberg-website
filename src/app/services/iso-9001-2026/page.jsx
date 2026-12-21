@@ -411,6 +411,11 @@ export default function ISO9001_2026() {
                 </p>
               </div>
 
+               {/* DPDP Consulting Callout */}
+              <div className="mt-12">
+                <DPDPCallout />
+              </div>
+
               {/* Timeline */}
               <div>
                 <h2 className="mt-12 font-display text-3xl">
@@ -879,9 +884,9 @@ export default function ISO9001_2026() {
           <EnquiryForm compact sourcePage="iso-9001-2026" />
         </section>
         {/* DPDP Consulting Callout */}
-<section className="container-x pb-16">
+{/* <section className="container-x pb-16">
   <DPDPCallout />
-</section>
+</section> */}
       </>
     </Layout>
   );
