@@ -17,7 +17,8 @@ def send_dpdp_enquiry_email(name, phone, business_type):
     api_key = os.getenv("BREVO_API_KEY")
     from_email = os.getenv("FROM_EMAIL")
     from_name = os.getenv("FROM_NAME", "Hawksberg International")
-    admin_email = os.getenv("ADMIN_EMAIL")
+    # admin_email = os.getenv("ADMIN_EMAIL")
+    admin_email = os.getenv("ADMIN_EMAIL_2")
 
     if not all([api_key, from_email, admin_email]):
         logger.error("DPDP Brevo email configuration missing")
