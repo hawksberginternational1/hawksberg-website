@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Layout from "@/components/Layout";
 import EnquiryForm from "@/components/EnquiryForm";
+import DPDPCallout from "@/components/DPDPCallout";
 
 import iso9001Img from "@/assets/iso90001-2026.webp";
 
@@ -877,6 +878,10 @@ export default function ISO9001_2026() {
         <section className="container-x pb-20 lg:hidden">
           <EnquiryForm compact sourcePage="iso-9001-2026" />
         </section>
+        {/* DPDP Consulting Callout */}
+<section className="container-x pb-16">
+  <DPDPCallout />
+</section>
       </>
     </Layout>
   );

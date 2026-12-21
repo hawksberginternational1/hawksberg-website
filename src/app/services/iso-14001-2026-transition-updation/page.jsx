@@ -3,6 +3,7 @@ import Layout from "@/components/Layout";
 import EnquiryForm from "@/components/EnquiryForm";
 import Image from "next/image";
 import iso14001TransitionImage from "@/assets/isotransition-updation.webp";
+import DPDPCallout from "@/components/DPDPCallout";
 
 export const metadata = {
   title: "ISO 14001:2026 Transition & Updation | Chennai",
@@ -355,6 +356,11 @@ export default function ISO14001TransitionPage() {
             </aside>
           </div>
         </div>
+
+        {/* DPDP Consulting Callout */}
+        <section className="container-x mx-auto px-5 pb-16">
+          <DPDPCallout />
+        </section>
       </main>
     </Layout>
   );

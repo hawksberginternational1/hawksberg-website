@@ -1,5 +1,6 @@
 import Layout from "@/components/Layout";
 import ServicePage from "@/components/ServicePage";
+import DPDPCallout from "@/components/DPDPCallout";
 
 // Services Grid image
 import iatf16949GridImage from "@/assets/services/iatf-16949.webp";
@@ -64,6 +65,10 @@ export default function IATF16949() {
   return (
     <Layout>
       <ServicePage service={service} />
+      {/* DPDP Consulting Callout */}
+      <div className="container-x mx-auto px-5 pb-16">
+        <DPDPCallout />
+      </div>
     </Layout>
   );
 }

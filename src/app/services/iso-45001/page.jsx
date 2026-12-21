@@ -1,5 +1,6 @@
 import Layout from "@/components/Layout";
 import ServicePage from "@/components/ServicePage";
+import DPDPCallout from "@/components/DPDPCallout";
 
 // Services Grid image
 import iso45001GridImage from "@/assets/services/iso-45001.webp";
@@ -74,6 +75,10 @@ export default function ISO45001() {
   return (
     <Layout>
       <ServicePage service={service} />
+      {/* DPDP Consulting Callout */}
+      <div className="container-x mx-auto px-5 pb-16">
+        <DPDPCallout />
+      </div>
     </Layout>
   );
 }

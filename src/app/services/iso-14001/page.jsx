@@ -1,5 +1,6 @@
 import Layout from "@/components/Layout";
 import ServicePage from "@/components/ServicePage";
+import DPDPCallout from "@/components/DPDPCallout";
 import Link from "next/link";
 
 // Services Grid image
@@ -103,6 +104,10 @@ export default function ISO14001() {
     </Link>
   </div>
 </section>
+{/* DPDP Consulting Callout */}
+      <div className="container-x mx-auto px-5 pb-16">
+        <DPDPCallout />
+      </div>
     </Layout>
   );
 }

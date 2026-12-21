@@ -1,5 +1,6 @@
 import Layout from "@/components/Layout";
 import ServicePage from "@/components/ServicePage";
+import DPDPCallout from "@/components/DPDPCallout";
 
 import iso27001Image from "@/assets/services/iso-27001.webp";
 import iso27001HeroBg from "@/assets/page-hero-bg.webp";
@@ -157,6 +158,9 @@ export default function ISO27001() {
   return (
     <Layout>
       <ServicePage service={service} />
+       <div className="container-x mx-auto px-5 pb-16">
+        <DPDPCallout />
+      </div>
     </Layout>
   );
 }

@@ -1709,3 +1709,154 @@ input::-webkit-credentials-auto-fill-button {
     animation: none !important;
   }
 }
+
+
+
+/* ========================================
+   DPDP ANNOUNCEMENT BAR
+======================================== */
+
+.announcement-bar {
+  position: relative;
+  z-index: 1000;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #071b35;
+  color: #ffffff;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.announcement-message {
+  margin: 0;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.announcement-link {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+.announcement-link:hover {
+  opacity: 0.8;
+}
+
+.announcement-close {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.announcement-close:hover {
+  opacity: 0.7;
+}
+
+.announcement-close:focus-visible,
+.announcement-link:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .announcement-bar {
+    min-height: 60px;
+    padding: 10px 38px 10px 12px;
+    flex-wrap: wrap;
+    gap: 3px 6px;
+  }
+
+  .announcement-message,
+  .announcement-link {
+    font-size: 11px;
+  }
+
+  .announcement-close {
+    right: 6px;
+    width: 26px;
+    height: 26px;
+    font-size: 21px;
+  }
+}
+
+
+
+
+/* DPDP Enquiry Form - Visible Input Fields */
+
+.dpdp-form input,
+.dpdp-form select,
+.dpdp-form textarea {
+  width: 100%;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #172033;
+  padding: 13px 15px;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Placeholder */
+.dpdp-form input::placeholder,
+.dpdp-form textarea::placeholder {
+  color: #8993a1;
+  opacity: 1;
+}
+
+/* Focus */
+.dpdp-form input:focus,
+.dpdp-form select:focus,
+.dpdp-form textarea:focus {
+  border-color: #d99b32;
+  box-shadow: 0 0 0 3px rgba(217, 155, 50, 0.15);
+}
+
+/* Select field */
+.dpdp-form select {
+  cursor: pointer;
+  min-height: 48px;
+}
+
+/* Textarea */
+.dpdp-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .dpdp-form input,
+  .dpdp-form select,
+  .dpdp-form textarea {
+    padding: 12px;
+    font-size: 14px;
+  }
+}

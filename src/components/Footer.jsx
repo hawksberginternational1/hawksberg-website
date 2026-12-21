@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { company } from "@/data/site";
 import logo from "@/assets/shieldlogo.jpg";
+import { Lightbulb } from "lucide-react";
 
 import facebookIcon from "@/assets/social/facebook.svg";
 import linkedinIcon from "@/assets/social/linkedin.svg";
@@ -170,6 +171,15 @@ export default function Footer() {
                 → DPDP Consulting
               </Link>
             </li>
+           <li>
+  <Link
+    href="/dpdp-consulting-chennai"
+    className="inline-flex items-center transition-all duration-300 hover:text-gold hover:translate-x-1"
+  >
+    <Lightbulb className="mr-2 h-4 w-4 text-gold" />
+    DPDP Consulting in Chennai
+  </Link>
+</li>
 
             <li>
               <Link

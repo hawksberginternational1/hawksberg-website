@@ -1,5 +1,6 @@
 import Layout from "@/components/Layout";
 import ServicePage from "@/components/ServicePage";
+import DPDPCallout from "@/components/DPDPCallout";
 
 // Services Grid image
 import dpdpGridImage from "@/assets/services/dpdp.webp";
@@ -240,6 +241,10 @@ export default function DPDP() {
   return (
     <Layout>
       <ServicePage service={service} />
+      {/* DPDP Consulting Callout */}
+      <div className="container-x mx-auto px-5 pb-16">
+        <DPDPCallout />
+      </div>  
     </Layout>
   );
 }
