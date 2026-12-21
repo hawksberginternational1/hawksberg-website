@@ -1,4 +1,4 @@
-import os
+﻿import os
 import logging
 from html import escape
 
@@ -647,14 +647,14 @@ def send_float_enquiry_email(email, mobile_number, request_type, created_at):
     </div>
     """
 
+  
     recipients = [
-        address.strip()
-        for address in (ADMIN_EMAIL, ADMIN_EMAIL_2)
-        if address and address.strip()
-    ]
+        ADMIN_EMAIL_2.strip()
+    ] if ADMIN_EMAIL_2 and ADMIN_EMAIL_2.strip() else []
 
     if not recipients:
-        recipients = ["jagayathri722@gmail.com"]
+        logging.error("ADMIN_EMAIL_2 is not configured for float enquiry")
+        return False
 
     payload = {
         "sender": {
