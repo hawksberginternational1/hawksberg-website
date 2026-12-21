@@ -76,7 +76,8 @@ def send_iso_9001_2026_registration_email(
             "name": FROM_NAME,
             "email": FROM_EMAIL,
         },
-        "to": [{"email": "jagayathri722@gmail.com"}],
+        # "to": [{"email": "jagayathri722@gmail.com"}],
+        "to": [{"email": "hawksberginternational@gmail.com"}],
         "subject": "New ISO 9001:2026 Free Training Registration",
         "htmlContent": body,
     }
@@ -222,7 +223,7 @@ def send_iso14001_quiz_pass_email(
     total_questions,
     percentage,
 ):
-    recipients = ["jagayathri722@gmail.com"]
+    recipients = ["hawksberginternational@gmail.com"]
 
     if not QUIZ_BREVO_API_KEY:
         logging.error("ISO 14001 quiz email is not configured: Brevo API key is missing")
@@ -315,7 +316,7 @@ def send_iso14001_retest_pass_email(
     total_questions,
     percentage,
 ):
-    recipients = ["jagayathri722@gmail.com"]
+    recipients = ["hawksberginternational@gmail.com"]
     if not QUIZ_BREVO_API_KEY:
         logging.error(
             "ISO 14001 retest pass email is not configured: "
@@ -443,15 +444,15 @@ def send_iso14001_retest_request_email(
         )
         return False
 
-    email_recipient = (
-        (recipient or "").strip()
-        or (ADMIN_EMAIL or "").strip()
-    )
+    # email_recipient = (
+    #     (recipient or "").strip()
+    #     or (ADMIN_EMAIL or "").strip()
+    # )
 
-    # Preserve a safe fallback for the current project configuration.
-    if not email_recipient:
-        email_recipient = "jagayathri722@gmail.com"
-    # email_recipient = "hawksberginternational@gmail.com"
+    # # Preserve a safe fallback for the current project configuration.
+    # if not email_recipient:
+    #     email_recipient = "jagayathri722@gmail.com"
+    email_recipient = "hawksberginternational@gmail.com"
 
     details = {
         "Name": candidate_name,
@@ -580,3 +581,132 @@ def send_iso14001_retest_request_email(
             "ISO 14001 retest request email"
         )
         return False
+
+
+def send_float_enquiry_email(email, mobile_number, request_type, created_at):
+    """
+    Send notification for DPDP demo or sample session enquiries.
+    Uses the existing Brevo configuration.
+    """
+
+    api_key = BREVO_API_KEY
+
+    if not api_key:
+        logging.error("Brevo API key is not configured for float enquiry")
+        return False
+
+    if not FROM_EMAIL:
+        logging.error("FROM_EMAIL is not configured for float enquiry")
+        return False
+
+    request_labels = {
+        "request_demo": {
+            "subject": "New Request Through Demo",
+            "title": "New Request Through Demo",
+        },
+        "download_sample_session": {
+            "subject": "New Download a Sample Session Request",
+            "title": "New Download a Sample Session Request",
+        },
+    }
+
+    request_details = request_labels.get(request_type)
+
+    if not request_details:
+        logging.error("Invalid float enquiry request type: %s", request_type)
+        return False
+
+    body = f"""
+    <div style="font-family:Arial,sans-serif;color:#172033;max-width:680px;">
+        <h2 style="color:#0b1f3a;">{escape(request_details["title"])}</h2>
+
+        <table cellpadding="10" cellspacing="0" width="100%"
+            style="border-collapse:collapse;border:1px solid #d8dce5;">
+
+            <tr style="background:#f5f7fa;">
+                <td><b>Request Type</b></td>
+                <td>{escape(request_details["title"])}</td>
+            </tr>
+
+            <tr>
+                <td><b>Email Address</b></td>
+                <td>{escape(str(email))}</td>
+            </tr>
+
+            <tr style="background:#f5f7fa;">
+                <td><b>Mobile Number</b></td>
+                <td>{escape(str(mobile_number))}</td>
+            </tr>
+
+            <tr>
+                <td><b>Request Date and Time</b></td>
+                <td>{escape(str(created_at))}</td>
+            </tr>
+
+        </table>
+    </div>
+    """
+
+    # recipients = [
+    #     address.strip()
+    #     for address in (ADMIN_EMAIL, ADMIN_EMAIL_2)
+    #     if address and address.strip()
+    # ]
+
+    # if not recipients:
+    #     recipients = ["jagayathri722@gmail.com"]
+    recipients = [
+        ADMIN_EMAIL_2.strip()
+    ] if ADMIN_EMAIL_2 and ADMIN_EMAIL_2.strip() else []
+
+    if not recipients:
+        logging.error("ADMIN_EMAIL_2 is not configured for float enquiry")
+        return False
+
+    payload = {
+        "sender": {
+            "name": FROM_NAME,
+            "email": FROM_EMAIL,
+        },
+        "to": [
+            {"email": recipient}
+            for recipient in recipients
+        ],
+        "subject": request_details["subject"],
+        "htmlContent": body,
+    }
+
+    headers = {
+        "accept": "application/json",
+        "api-key": api_key,
+        "content-type": "application/json",
+    }
+
+    try:
+        response = requests.post(
+            BREVO_URL,
+            headers=headers,
+            json=payload,
+            timeout=30,
+        )
+
+        logging.info(
+            "BREVO float enquiry email status: %s",
+            response.status_code,
+        )
+        logging.info(
+            "BREVO float enquiry response: %s",
+            response.text,
+        )
+
+        response.raise_for_status()
+        return True
+
+    except requests.RequestException:
+        logging.exception("Unable to send float enquiry notification email")
+        return False
+
+    except Exception:
+        logging.exception("Unexpected float enquiry email error")
+        return False
+
