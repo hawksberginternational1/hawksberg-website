@@ -647,14 +647,7 @@ def send_float_enquiry_email(email, mobile_number, request_type, created_at):
     </div>
     """
 
-    # recipients = [
-    #     address.strip()
-    #     for address in (ADMIN_EMAIL, ADMIN_EMAIL_2)
-    #     if address and address.strip()
-    # ]
-
-    # if not recipients:
-    #     recipients = ["jagayathri722@gmail.com"]
+  
     recipients = [
         ADMIN_EMAIL_2.strip()
     ] if ADMIN_EMAIL_2 and ADMIN_EMAIL_2.strip() else []
