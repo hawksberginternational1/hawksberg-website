@@ -3,6 +3,10 @@
 
 import { useEffect, useState } from "react";
 import dpdpImage from "@/assets/services/dpdp.webp";
+import freeDemoBanner from "@/assets/images/free-demo-banner.webp";
+import trainingBanner from "@/assets/images/training-sample-banner.webp";
+import Image from "next/image";
+import GetFreeDemoFloat from "@/components/GetFreeDemoFloat";
 
 const DEADLINE = new Date("2027-05-13T00:00:00+05:30").getTime();
 
@@ -429,7 +433,12 @@ function EnquiryForm() {
 }
 
 
+// export default function DPDPConsultingPage() {
+//   return (
 export default function DPDPConsultingPage() {
+  const [showDemoForm, setShowDemoForm] = useState(false);
+    const [demoRequestType, setDemoRequestType] = useState("request_demo");
+
   return (
     <main className="bg-white text-[#172033]">
 
@@ -548,7 +557,7 @@ export default function DPDPConsultingPage() {
       </section>
 
       {/* BUSINESS AFFECTED */}
-      <section className="bg-[#f3f7fa] py-16 md:py-20">
+      {/* <section className="bg-[#f3f7fa] py-16 md:py-20">
         <div className="container-x mx-auto px-5">
           <h2 className="font-display text-3xl font-bold md:text-4xl">
             Is your business affected?
@@ -561,10 +570,80 @@ export default function DPDPConsultingPage() {
             finance and HR businesses.
           </p>
         </div>
+      </section> */}
+
+      {/* BUSINESS AFFECTED */}
+      <section className="bg-[#f3f7fa] py-16 md:py-20">
+        <div className="container-x mx-auto grid items-center gap-10 px-5 lg:grid-cols-2">
+
+          {/* LEFT CONTENT */}
+          <div>
+            <h2 className="font-display text-3xl font-bold md:text-4xl">
+              Is your business affected?
+            </h2>
+
+            <p className="mt-5 max-w-4xl leading-8 text-[#596779]">
+              If you collect or use digital personal data of customers,
+              students, patients or employees, the Act is likely to apply
+              to you. This includes e-commerce, education, healthcare, IT,
+              finance and HR businesses.
+            </p>
+          </div>
+
+          {/* RIGHT SIDE IMAGE */}
+          {/* <div className="flex justify-center lg:justify-end">
+            <Image
+              src={freeDemoBanner}
+              alt="Interested in a Demo - Hawksberg International"
+              className="h-auto w-full max-w-[520px] object-contain"
+              priority
+            />
+          </div> */}
+          {/* <div className="flex justify-center lg:justify-end">
+  <button
+    type="button"
+    onClick={() => setShowDemoForm(true)}
+    className="w-full max-w-[520px] cursor-pointer transition-transform duration-300 hover:scale-[1.02]"
+  >
+    <Image
+      src={freeDemoBanner}
+      alt="Interested in a Demo - Request a Demo"
+      className="h-auto w-full object-contain"
+      priority
+    />
+  </button>
+</div> */}
+
+{/* RIGHT SIDE DEMO IMAGE */}
+<div className="flex justify-center lg:justify-end">
+  <div className="relative w-full max-w-[520px]">
+    <Image
+      src={freeDemoBanner}
+      alt="Interested in a Demo - Hawksberg International"
+      className="h-auto w-full object-contain"
+      priority
+    />
+
+    {/* Only yellow Request a Demo button is clickable */}
+    <button
+      type="button"
+      // onClick={() => setShowDemoForm(true)}
+      onClick={() => {
+  setDemoRequestType("request_demo");
+  setShowDemoForm(true);
+}}
+      aria-label="Request a Demo"
+      className="absolute left-[45%] top-[74%] h-[20%] w-[51%] cursor-pointer rounded-full"
+    />
+  </div>
+</div>
+
+        </div>
       </section>
 
+
       {/* PENALTIES */}
-      <section className="container-x mx-auto px-5 py-16 md:py-20">
+      {/* <section className="container-x mx-auto px-5 py-16 md:py-20">
         <div className="rounded-2xl border-l-4 border-[#f2a900] bg-[#fff8e8] p-7 md:p-10">
           <h2 className="font-display text-3xl font-bold md:text-4xl">
             What happens if you are not ready?
@@ -577,7 +656,67 @@ export default function DPDPConsultingPage() {
             trust.
           </p>
         </div>
-      </section>
+      </section> */}
+
+{/* WHAT HAPPENS IF NOT READY */}
+<section className="bg-white py-16 md:py-20">
+  <div className="container-x mx-auto grid items-center gap-10 px-5 lg:grid-cols-2">
+
+    {/* LEFT SIDE IMAGE */}
+    {/* <div className="flex justify-center lg:justify-start">
+      <Image
+        src={trainingBanner}
+        alt="Experience Our Training - Hawksberg International"
+        className="h-auto w-full max-w-[600px] object-contain"
+      />
+    </div> */}
+   
+
+
+{/* LEFT SIDE TRAINING IMAGE */}
+<div className="flex justify-center lg:justify-start">
+  <div className="relative w-full max-w-[600px]">
+    <Image
+      src={trainingBanner}
+      alt="Experience Our Training - Download Sample Session"
+      className="h-auto w-full object-contain"
+    />
+
+    {/* Only Download Sample Session button is clickable */}
+    <button
+      type="button"
+      // onClick={() => setShowDemoForm(true)}
+      onClick={() => {
+  setDemoRequestType("download_sample_session");
+  setShowDemoForm(true);
+}}
+      aria-label="Download Sample Session"
+      className="absolute left-[44%] top-[73%] h-[20%] w-[52%] cursor-pointer rounded-full"
+    />
+  </div>
+</div>
+
+
+    {/* RIGHT SIDE CONTENT */}
+    <div className="rounded-2xl border-l-4 border-[#e9aa00] bg-[#fff9e9] p-8 md:p-10">
+      <h2 className="font-display text-3xl font-bold text-[#172033] md:text-4xl">
+        What happens if you are not ready?
+      </h2>
+
+      <p className="mt-6 leading-8 text-[#596779]">
+        The Act provides heavy penalties, which can reach ₹250 crore
+        for failing to keep reasonable security safeguards [verify
+        against the current Act].
+      </p>
+
+      <p className="mt-3 leading-8 text-[#596779]">
+        A data breach also damages customer trust.
+      </p>
+    </div>
+
+  </div>
+</section>
+
 
       {/* WHAT WE DO */}
       <section className="bg-[#f3f7fa] py-16 md:py-20">
@@ -766,7 +905,15 @@ export default function DPDPConsultingPage() {
           </p>
         )}
       </section>
-
+{/* <GetFreeDemoFloat
+  isOpen={showDemoForm}
+  onClose={() => setShowDemoForm(false)}
+/> */}
+<GetFreeDemoFloat
+  isOpen={showDemoForm}
+  onClose={() => setShowDemoForm(false)}
+  requestType={demoRequestType}
+/>
     </main>
   );
 }
