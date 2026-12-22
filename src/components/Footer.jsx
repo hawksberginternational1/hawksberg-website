@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { company } from "@/data/site";
 import logo from "@/assets/shieldlogo.jpg";
-import { Lightbulb } from "lucide-react";
+// import { Lightbulb } from "lucide-react";
 
 import facebookIcon from "@/assets/social/facebook.svg";
 import linkedinIcon from "@/assets/social/linkedin.svg";
@@ -163,21 +163,47 @@ export default function Footer() {
               </Link>
             </li>
 
-            <li>
+            {/* <li>
               <Link
                 href="/services/dpdp"
                 className="inline-flex items-center transition-all duration-300 hover:text-gold hover:translate-x-1"
               >
                 → DPDP Consulting
               </Link>
-            </li>
-           <li>
+            </li> */}
+            <li>
+  <Link
+    href="/services/dpdp"
+    className="inline-flex items-center gap-2 transition-all duration-300 hover:text-gold hover:translate-x-1"
+  >
+    <span>→ DPDP Consulting</span>
+    <span className="rounded-full bg-red-600 px-2 py-0.5 text-[10px] font-bold text-white">
+      New
+    </span>
+  </Link>
+</li>
+           {/* <li>
   <Link
     href="/dpdp-consulting-chennai"
     className="inline-flex items-center transition-all duration-300 hover:text-gold hover:translate-x-1"
   >
-    <Lightbulb className="mr-2 h-4 w-4 text-gold" />
+   
     DPDP Consulting in Chennai
+  </Link>
+</li> */}
+
+<li>
+  <Link
+    href="/dpdp-consulting-chennai"
+    className="inline-flex flex-nowrap items-center gap-2 whitespace-nowrap transition-all duration-300 hover:text-gold hover:translate-x-1"
+  >
+    <span className="whitespace-nowrap">
+      → DPDP Consulting in Chennai
+    </span>
+
+    <span className="shrink-0 rounded-full bg-red-600 px-2 py-0.5 text-[10px] font-bold text-white">
+      New
+    </span>
   </Link>
 </li>
 
