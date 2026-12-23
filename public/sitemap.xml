@@ -1,83 +1,172 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.hawksberginternational.com/</loc></url>
-  <url><loc>https://www.hawksberginternational.com/about</loc></url>
-  <url><loc>https://www.hawksberginternational.com/contact</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/advance-cloud-computing</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/advanced-penetration-testing-red-teaming</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/android-developer</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/android-penetration-tester</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/artificial-intelligence</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/aws-basic-training</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/bug-bounty</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/ccna</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/ccnp</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/certified-penetration-tester</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/cissp-training</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/computer-forensic-training</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/cyber-psychology</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/cyber-security-professional</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/data-science-python</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/devops-certification</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/diploma-advanced-cloud-network-security</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/diploma-cyber-security</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/diploma-machine-learning</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/diploma-network-security</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/diploma-web-security</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/django-developer</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/embedded-system-robotics</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/ethical-hacking</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/iot-development</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/iot-penetration-tester</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/java-programming</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/machine-learning-python</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/microsoft-azure-training</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/network-penetration-tester</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/penetration-testing</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/python-programming</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/reverse-engineering</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/secure-full-stack-developer</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/soc-analyst-training</loc></url>
-  <url><loc>https://www.hawksberginternational.com/courses/web-application-penetration-tester</loc></url>
-  <url><loc>https://www.hawksberginternational.com/info/gdpr</loc></url>
-  <url><loc>https://www.hawksberginternational.com/info/mobile-pentest</loc></url>
-  <url><loc>https://www.hawksberginternational.com/info/network-pentest</loc></url>
-  <url><loc>https://www.hawksberginternational.com/info/soc-consulting</loc></url>
-  <url><loc>https://www.hawksberginternational.com/info/vapt</loc></url>
-  <url><loc>https://www.hawksberginternational.com/info/web-pentest</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/fssc-22000-lead-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iatf-16949-internal-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-13485-internal-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-13485-lead-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-14001-internal-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-14001-lead-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-15189-internal-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-15189-lead-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-17025-internal-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-17025-lead-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-22000-internal-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-22000-lead-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-22301-internal-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-22301-lead-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-27001-internal-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-27001-lead-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-31000-internal-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-31000-risk-management</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-45001-internal-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-45001-lead-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-50001-internal-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-50001-lead-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-9001-internal-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-9001-lead-auditor</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/iso-foundation</loc></url>
-  <url><loc>https://www.hawksberginternational.com/iso-training/online-iso-training</loc></url>
-  <url><loc>https://www.hawksberginternational.com/services/dpdp</loc></url>
-  <url><loc>https://www.hawksberginternational.com/services/iatf-16949</loc></url>
-  <url><loc>https://www.hawksberginternational.com/services/iso-14001</loc></url>
-  <url><loc>https://www.hawksberginternational.com/services/iso-27001</loc></url>
-  <url><loc>https://www.hawksberginternational.com/services/iso-45001</loc></url>
-  <url><loc>https://www.hawksberginternational.com/services/iso-50001</loc></url>
-  <url><loc>https://www.hawksberginternational.com/services/iso-9001</loc></url>
-  <url><loc>https://www.hawksberginternational.com/services/tisax</loc></url>
-  <url><loc>https://www.hawksberginternational.com/training</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://www.hawksberginternational.com/</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>1.0000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/about</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/ISO-consulting-services</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/iso-training</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/training-login</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/contact</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/services/iso-27001</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/courses/ethical-hacking</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/services/iso-9001</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/services/iso-14001</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/services/iso-45001</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/services/iso-50001</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/services/iatf-16949</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/services/dpdp</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/courses/bug-bounty</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/courses/ccna</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/courses/python-programming</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/courses/ccnp</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/courses/penetration-testing</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/courses/java-programming</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/dpdp-consulting-chennai</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/services/iso-consultant-chennai</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/info/gdpr</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/info/soc-consulting</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/info/vapt</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/info/web-pentest</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/info/mobile-pentest</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/info/network-pentest</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/iso-training/iso-lead-auditor-Training-Chennai</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/iso-training/iso-internal-auditor-Training-Chennai</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/iso-training/iso-foundation</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/iso-training/online-iso-training</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/services/iso-9001-2026</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://www.hawksberginternational.com/services/tisax-certification-Chennai</loc>
+<lastmod>2026-12-23T02:38:58+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
 </urlset>
