@@ -207,9 +207,9 @@ export default function Testimonials() {
                 </p>
               </div> */}
 
-              <p className="text-[10px] font-medium uppercase tracking-wider text-white">
+              {/* <p className="text-[10px] font-medium uppercase tracking-wider text-white">
                 Hawksberg International Certification
-              </p>
+              </p> */}
             </div>
 
           </div>
