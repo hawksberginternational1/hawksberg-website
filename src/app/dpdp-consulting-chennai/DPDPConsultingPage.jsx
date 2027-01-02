@@ -789,8 +789,8 @@ export default function DPDPConsultingPage() {
             We are a Chennai based ISO consulting and training company
             serving clients all over India. Because we work on ISO 27001
             and information security, we connect DPDP requirements with
-            practical controls. [Add your real experience, client types
-            and years.]
+            practical controls.
+            
           </p>
         </div>
       </section>
