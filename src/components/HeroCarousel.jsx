@@ -16,26 +16,42 @@ import hero2Mobile from "@/assets/hero2Mobile.webp";
 import hero3Mobile from "@/assets/hero3Mobile.webp";
 import herosMobile from "@/assets/herosMobile.webp";
 const slides = [
-//   {
-//     type: "video",
-//     src: "/video/homepagevideo.mp4",
 
-//     eyebrow: "ISO Consultancy & Training",
-//     title: "Delivering Excellence in Compliance & Cyber Security",
-//     sub: "From ISO certification to cyber security training — Hawksberg International delivers measurable, audit-ready outcomes for enterprises across the globe.",
-//     button: "Explore Services",
-// link: "/services/iso-27001",
-//   },
+// {
+//   type: "image",
+//   src: heros,
+//    mobileSrc: herosMobile,
+
+//   eyebrow: "ISO Consultancy & Training",
+//   title: "Delivering Excellence in Compliance & Cyber Security",
+//   sub: "From ISO certification to cyber security training — Hawksberg International delivers measurable, audit-ready outcomes for enterprises across the globe.",
+//   button: "Explore Services",
+//   link: "/services/iso-27001",
+// },
 {
   type: "image",
   src: heros,
-   mobileSrc: herosMobile,
+  mobileSrc: herosMobile,
 
-  eyebrow: "ISO Consultancy & Training",
-  title: "Delivering Excellence in Compliance & Cyber Security",
-  sub: "From ISO certification to cyber security training — Hawksberg International delivers measurable, audit-ready outcomes for enterprises across the globe.",
-  button: "Explore Services",
-  link: "/services/iso-27001",
+  eyebrow: "ISO CONSULTANCY & COMPLIANCE",
+  title: "ISO Certification & Compliance Consultants for Businesses in India and UAE",
+  sub: "Helping organisations achieve ISO certification readiness through expert consultancy, management system implementation, internal audits and compliance support.",
+
+ badges: [
+  { name: "ISO 9001", link: "/services/iso-9001" },
+  { name: "ISO 14001", link: "/services/iso-14001" },
+  { name: "ISO 45001", link: "/services/iso-45001" },
+  { name: "ISO 27001", link: "/services/iso-27001" },
+  { name: "IATF 16949", link: "/services/iatf-16949" },
+  { name: "TISAX", link: "/services/tisax" },
+],
+
+  button: "Get a Free ISO Consultation",
+  link: "/contact",
+  secondaryButton: "Explore Our Services",
+  secondaryLink: "/services/iso-27001",
+
+  location: "Chennai, India  |  Dubai, UAE  |  Supporting businesses across international markets",
 },
 
   {
@@ -215,7 +231,7 @@ className={`mt-5 font-semibold leading-[1.08]
         : slide.title === "Our Trainings"
         ? "max-w-2xl text-[30px] lg:text-[40px]"
         // : "max-w-3xl text-[42px] lg:text-[52px]"
-        : "max-w-3xl text-[28px] sm:text-[34px] lg:text-[52px]"
+      : "max-w-3xl text-[24px] sm:text-[28px] lg:text-[38px]"
     }`}
   style={{
     fontFamily: "Copperplate, 'Copperplate Gothic Light', serif",
@@ -238,13 +254,46 @@ className={`mt-5 font-semibold leading-[1.08]
     ease: "easeOut",
   }}
   // className="mt-6 max-w-xl text-[18px] lg:text-[20px] leading-9 text-white/85"
-  className="mt-5 max-w-xl text-[15px] sm:text-[16px] lg:text-[20px] leading-7 lg:leading-9 text-white/85"
+  className="mt-4 max-w-xl text-[13px] sm:text-[14px] lg:text-[16px] leading-6 lg:leading-7 text-white/85"
   style={{
     fontFamily: "'Playfair Display', serif",
   }}
 >
   {slide.sub}
 </motion.p>
+{/* 
+{slide.badges && (
+  <div className="mt-5 flex flex-wrap gap-3">
+    {slide.badges.map((badge) => (
+      <span
+        key={badge}
+        className="rounded-full border border-white/70 px-4 py-2 text-sm font-semibold text-white"
+      >
+        {badge}
+      </span>
+    ))}
+  </div>
+)} */}
+{slide.badges && (
+  <div className="mt-5 flex flex-wrap gap-3">
+    {slide.badges.map((badge) => (
+      <Link
+        key={badge.name}
+        href={badge.link}
+        className="rounded-full border border-white/70 px-4 py-2 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#ffb900] hover:border-[#ffb900] hover:text-black"
+      >
+        {badge.name}
+      </Link>
+    ))}
+  </div>
+)}
+
+{slide.location && (
+  <p className="mt-5 text-sm text-white/90">
+    <span className="mr-2">📍</span>
+    {slide.location}
+  </p>
+)}
 
             {/* <button 
            className="mt-10 rounded-full bg-[#d89d2d] px-8 py-3 text-[18px] font-semibold text-black transition hover:scale-105">

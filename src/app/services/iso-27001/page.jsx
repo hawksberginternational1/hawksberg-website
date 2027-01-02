@@ -158,9 +158,9 @@ export default function ISO27001() {
   return (
     <Layout>
       <ServicePage service={service} />
-       <div className="container-x mx-auto px-5 pb-16">
+       {/* <div className="container-x mx-auto px-5 pb-16">
         <DPDPCallout />
-      </div>
+      </div> */}
     </Layout>
   );
 }
