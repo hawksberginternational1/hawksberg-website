@@ -6,13 +6,19 @@ import useReveal from "@/hooks/useReveal";
 // TRAINING IMAGES
 // =====================================================
 
-import ethicalHackingImg from "@/assets/trainings/ethical-hacking.webp";
-import ccnaImg from "@/assets/trainings/ccna.webp";
-import pythonImg from "@/assets/trainings/python.webp";
-import bugBountyImg from "@/assets/trainings/bug-bounty.webp";
-import javaImg from "@/assets/trainings/java.webp";
-import ccnpImg from "@/assets/trainings/ccnp.webp";
-import penetrationTestingImg from "@/assets/trainings/penetration-testing.webp";
+// import ethicalHackingImg from "@/assets/trainings/ethical-hacking.webp";
+// import ccnaImg from "@/assets/trainings/ccna.webp";
+// import pythonImg from "@/assets/trainings/python.webp";
+// import bugBountyImg from "@/assets/trainings/bug-bounty.webp";
+// import javaImg from "@/assets/trainings/java.webp";
+// import ccnpImg from "@/assets/trainings/ccnp.webp";
+// import penetrationTestingImg from "@/assets/trainings/penetration-testing.webp";
+import iso9001Img from "@/assets/trainings/iso-9001.webp";
+import iso14001Img from "@/assets/trainings/iso-14001.webp";
+import iso45001Img from "@/assets/trainings/iso-45001.webp";
+import iso27001Img from "@/assets/trainings/iso-27001.webp";
+import iso22000Img from "@/assets/trainings/iso-22000.webp";
+import iso50001Img from "@/assets/trainings/iso-50001.webp";
 
 // =====================================================
 // TRAINING GRID DATA
@@ -21,44 +27,76 @@ import penetrationTestingImg from "@/assets/trainings/penetration-testing.webp";
 // No dependency on site.js.
 // =====================================================
 
+// const trainingCards = [
+//   {
+//     slug: "ethical-hacking",
+//     title: "Ethical Hacking Training",
+//     image: ethicalHackingImg,
+//   },
+//   {
+//     slug: "bug-bounty",
+//     title: "Bug Bounty Training",
+//     image: bugBountyImg,
+//   },
+//   {
+//     slug: "ccna",
+//     title: "CCNA - Cisco Certified Network Associate",
+//     image: ccnaImg,
+//   },
+//   {
+//     slug: "python-programming",
+//     title: "Python Programming",
+//     image: pythonImg,
+//   },
+//   {
+//     slug: "ccnp",
+//     title: "CCNP - Cisco Certified Network Professional",
+//     image: ccnpImg,
+//   },
+//   {
+//     slug: "penetration-testing",
+//     title: "Penetration Testing",
+//     image: penetrationTestingImg,
+//   },
+//   {
+//     slug: "java-programming",
+//     title: "Java Programming",
+//     image: javaImg,
+//   },
+// ];
+
 const trainingCards = [
   {
-    slug: "ethical-hacking",
-    title: "Ethical Hacking Training",
-    image: ethicalHackingImg,
+    slug: "iso-9001-lead-auditor",
+    title: "ISO 9001 Lead Auditor Training",
+    image: iso9001Img,
   },
   {
-    slug: "bug-bounty",
-    title: "Bug Bounty Training",
-    image: bugBountyImg,
+    slug: "iso-14001-lead-auditor",
+    title: "ISO 14001 Lead Auditor Training",
+    image: iso14001Img,
   },
   {
-    slug: "ccna",
-    title: "CCNA - Cisco Certified Network Associate",
-    image: ccnaImg,
+    slug: "iso-45001-lead-auditor",
+    title: "ISO 45001 Lead Auditor Training",
+    image: iso45001Img,
   },
   {
-    slug: "python-programming",
-    title: "Python Programming",
-    image: pythonImg,
+    slug: "iso-27001-lead-auditor",
+    title: "ISO 27001 Lead Auditor Training",
+    image: iso27001Img,
   },
   {
-    slug: "ccnp",
-    title: "CCNP - Cisco Certified Network Professional",
-    image: ccnpImg,
+    slug: "iso-22000-lead-auditor",
+    title: "ISO 22000 Lead Auditor Training",
+    image: iso22000Img,
   },
   {
-    slug: "penetration-testing",
-    title: "Penetration Testing",
-    image: penetrationTestingImg,
-  },
-  {
-    slug: "java-programming",
-    title: "Java Programming",
-    image: javaImg,
+    slug: "iso-50001-lead-auditor",
+    title: "ISO 50001 Lead Auditor Training",
+    image: iso50001Img,
   },
 ];
-
 // =====================================================
 // TRAINING CARD
 // =====================================================
@@ -69,8 +107,9 @@ function TrainingCard({ training, index }) {
   return (
     <Link
       ref={ref}
-      // to={`/courses/${training.slug}`}
-      href={`/courses/${training.slug}`}
+    
+      // href={`/courses/${training.slug}`}
+      href={`/iso-training/${training.slug}`}
       style={{
         transitionDelay: `${(index % 3) * 90}ms`,
       }}
